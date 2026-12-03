@@ -10,7 +10,7 @@ Aplicación web híbrida para una tienda en línea de tecnología:
 | Servicio | URL |
 |---|---|
 | Portal web (Django en Vercel) | https://proyecto2-fast-api-one.vercel.app/ |
-| API (FastAPI) | `https://TU-API.onrender.com` ← reemplaza por la URL de tu API |
+| API (FastAPI) | https://proyecto2-fastapi.onrender.com |
 | Documentación Swagger | `https://TU-API.onrender.com/docs` |
 
 > Si la API está en el plan gratuito de Render, se "duerme" tras 15 minutos sin uso y la primera petición puede tardar cerca de un minuto. Para una demo, abre primero `/docs`.
